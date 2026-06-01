@@ -1,0 +1,240 @@
+export interface Product {
+  id: number
+  name: string
+  brand: string
+  category: 'sneakers' | 'tshirts' | 'hoodies' | 'jackets' | 'pants' | 'shorts' | 'accessories'
+  gender: 'men' | 'women' | 'unisex' | 'kids'
+  image: string
+  images: string[]
+  description: string
+  shortDescription: string
+  price: number
+  originalPrice?: number
+  sizes: string[]
+  colors: string[]
+  isNew?: boolean
+  isBestseller?: boolean
+  inStock: boolean
+}
+
+const products: Product[] = [
+  {
+    id: 1,
+    name: 'Ultraboost 22 Running Shoes',
+    brand: 'ThreadCo',
+    category: 'sneakers',
+    gender: 'unisex',
+    image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&auto=format&fit=crop',
+    images: [
+      'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&auto=format&fit=crop',
+    ],
+    description: 'Engineered for serious runners, these shoes feature responsive Boost cushioning and a Primeknit upper that adapts to your foot for a personalized fit. The Continental rubber outsole delivers exceptional grip on wet and dry surfaces.',
+    shortDescription: 'Responsive cushioning meets premium comfort for every run.',
+    price: 189,
+    originalPrice: 220,
+    sizes: ['US 6', 'US 7', 'US 8', 'US 9', 'US 10', 'US 11', 'US 12'],
+    colors: ['Core Black', 'Cloud White', 'Solar Red'],
+    isBestseller: true,
+    inStock: true,
+  },
+  {
+    id: 2,
+    name: 'Essential Cotton Tee',
+    brand: 'ThreadCo',
+    category: 'tshirts',
+    gender: 'men',
+    image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&auto=format&fit=crop',
+    images: [
+      'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&auto=format&fit=crop',
+    ],
+    description: 'Crafted from 100% organic cotton, this essential tee is incredibly soft and breathable. The relaxed fit makes it perfect for everyday wear, whether you\'re at the gym or out on the town.',
+    shortDescription: '100% organic cotton. Everyday comfort, timeless style.',
+    price: 35,
+    sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
+    colors: ['White', 'Black', 'Navy', 'Grey Heather', 'Forest Green'],
+    isNew: true,
+    inStock: true,
+  },
+  {
+    id: 3,
+    name: 'Street Zip Hoodie',
+    brand: 'ThreadCo',
+    category: 'hoodies',
+    gender: 'unisex',
+    image: 'https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=800&auto=format&fit=crop',
+    images: [
+      'https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=800&auto=format&fit=crop',
+    ],
+    description: 'This full-zip hoodie combines streetwear aesthetics with premium fleece comfort. The kangaroo pocket and adjustable drawstring hood make it a go-to layer for any occasion.',
+    shortDescription: 'Premium fleece streetwear hoodie with full-zip design.',
+    price: 85,
+    originalPrice: 110,
+    sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
+    colors: ['Carbon Black', 'Stone Grey', 'Navy Blue'],
+    isBestseller: true,
+    inStock: true,
+  },
+  {
+    id: 4,
+    name: 'Women\'s Floral Sundress',
+    brand: 'ThreadCo',
+    category: 'tshirts',
+    gender: 'women',
+    image: 'https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=800&auto=format&fit=crop',
+    images: [
+      'https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=800&auto=format&fit=crop',
+    ],
+    description: 'A breezy floral sundress perfect for warm days. Made from lightweight chiffon fabric with a flattering A-line silhouette and adjustable straps.',
+    shortDescription: 'Lightweight chiffon floral sundress for effortless summer style.',
+    price: 65,
+    sizes: ['XS', 'S', 'M', 'L', 'XL'],
+    colors: ['Floral Pink', 'Floral Blue', 'Floral White'],
+    isNew: true,
+    inStock: true,
+  },
+  {
+    id: 5,
+    name: 'Urban Puffer Jacket',
+    brand: 'ThreadCo',
+    category: 'jackets',
+    gender: 'unisex',
+    image: 'https://images.unsplash.com/photo-1544923246-77307dd654cb?w=800&auto=format&fit=crop',
+    images: [
+      'https://images.unsplash.com/photo-1544923246-77307dd654cb?w=800&auto=format&fit=crop',
+    ],
+    description: 'Stay warm without sacrificing style in this insulated puffer jacket. Water-resistant shell keeps you dry while the recycled fill provides exceptional warmth-to-weight ratio.',
+    shortDescription: 'Water-resistant puffer jacket with recycled insulation.',
+    price: 149,
+    originalPrice: 180,
+    sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
+    colors: ['Jet Black', 'Olive Green', 'Deep Navy'],
+    inStock: true,
+  },
+  {
+    id: 6,
+    name: 'Slim-Fit Chino Pants',
+    brand: 'ThreadCo',
+    category: 'pants',
+    gender: 'men',
+    image: 'https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=800&auto=format&fit=crop',
+    images: [
+      'https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=800&auto=format&fit=crop',
+    ],
+    description: 'These versatile slim-fit chinos transition seamlessly from office to weekend. Made from stretch-cotton twill for comfort and durability.',
+    shortDescription: 'Versatile slim-fit chinos in stretch-cotton twill.',
+    price: 75,
+    sizes: ['28x30', '30x30', '32x30', '32x32', '34x30', '34x32', '36x32'],
+    colors: ['Khaki', 'Navy', 'Charcoal', 'Olive'],
+    isBestseller: true,
+    inStock: true,
+  },
+  {
+    id: 7,
+    name: 'Athletic Shorts 3-Stripe',
+    brand: 'ThreadCo',
+    category: 'shorts',
+    gender: 'men',
+    image: 'https://images.unsplash.com/photo-1591195853828-11db59a44f43?w=800&auto=format&fit=crop',
+    images: [
+      'https://images.unsplash.com/photo-1591195853828-11db59a44f43?w=800&auto=format&fit=crop',
+    ],
+    description: 'Train harder in these lightweight athletic shorts. Moisture-wicking fabric keeps you dry, while the elastic waistband with drawstring ensures a secure fit during workouts.',
+    shortDescription: 'Lightweight moisture-wicking athletic shorts for peak performance.',
+    price: 45,
+    sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
+    colors: ['Black', 'Navy', 'Burgundy'],
+    inStock: true,
+  },
+  {
+    id: 8,
+    name: 'Women\'s Yoga Leggings',
+    brand: 'ThreadCo',
+    category: 'pants',
+    gender: 'women',
+    image: 'https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=800&auto=format&fit=crop',
+    images: [
+      'https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=800&auto=format&fit=crop',
+    ],
+    description: 'High-waist yoga leggings with four-way stretch fabric that moves with you. The hidden waistband pocket is perfect for cards or keys.',
+    shortDescription: 'High-waist four-way stretch leggings with hidden pocket.',
+    price: 70,
+    originalPrice: 90,
+    sizes: ['XS', 'S', 'M', 'L', 'XL'],
+    colors: ['Black', 'Midnight Blue', 'Dusty Rose', 'Sage Green'],
+    isNew: true,
+    inStock: true,
+  },
+  {
+    id: 9,
+    name: 'Classic Cap Snapback',
+    brand: 'ThreadCo',
+    category: 'accessories',
+    gender: 'unisex',
+    image: 'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=800&auto=format&fit=crop',
+    images: [
+      'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=800&auto=format&fit=crop',
+    ],
+    description: 'A classic snapback cap with an embroidered logo and structured 6-panel construction. The adjustable snap closure fits all head sizes.',
+    shortDescription: 'Structured 6-panel snapback with embroidered logo.',
+    price: 35,
+    sizes: ['One Size'],
+    colors: ['Black', 'White', 'Navy', 'Red'],
+    inStock: true,
+  },
+  {
+    id: 10,
+    name: 'Oversized Graphic Tee',
+    brand: 'ThreadCo',
+    category: 'tshirts',
+    gender: 'unisex',
+    image: 'https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=800&auto=format&fit=crop',
+    images: [
+      'https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=800&auto=format&fit=crop',
+    ],
+    description: 'Make a statement with this oversized graphic tee. Screen-printed artwork on heavyweight cotton gives this tee a premium feel and lasting print quality.',
+    shortDescription: 'Heavyweight cotton oversized tee with screen-printed artwork.',
+    price: 42,
+    sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
+    colors: ['Washed Black', 'Washed White', 'Vintage Grey'],
+    isNew: true,
+    inStock: true,
+  },
+  {
+    id: 11,
+    name: 'Court Classic Sneakers',
+    brand: 'ThreadCo',
+    category: 'sneakers',
+    gender: 'unisex',
+    image: 'https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&auto=format&fit=crop',
+    images: [
+      'https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&auto=format&fit=crop',
+    ],
+    description: 'Inspired by classic court footwear, these clean leather sneakers feature a cupsole construction for comfort and durability. A wardrobe essential that never goes out of style.',
+    shortDescription: 'Timeless leather court sneakers with cupsole construction.',
+    price: 110,
+    sizes: ['US 6', 'US 7', 'US 8', 'US 9', 'US 10', 'US 11', 'US 12'],
+    colors: ['White/Black', 'All White', 'Black/Gum'],
+    isBestseller: true,
+    inStock: true,
+  },
+  {
+    id: 12,
+    name: 'Windbreaker Jacket',
+    brand: 'ThreadCo',
+    category: 'jackets',
+    gender: 'unisex',
+    image: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&auto=format&fit=crop',
+    images: [
+      'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&auto=format&fit=crop',
+    ],
+    description: 'A lightweight windbreaker that packs down into its own pocket. Wind and light rain resistant, with reflective details for visibility.',
+    shortDescription: 'Packable windbreaker with wind and light rain resistance.',
+    price: 95,
+    sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
+    colors: ['Electric Blue', 'Neon Yellow', 'Black'],
+    inStock: true,
+  },
+]
+
+export default products
