@@ -162,7 +162,7 @@ function HomePage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-10">
             <div>
               <p className="text-2xl font-black uppercase tracking-tight mb-3">
-                Thread<span className="text-gray-500">Co</span>
+                ALHENA<span className="text-gray-500">SHOP</span>
               </p>
               <p className="text-sm text-gray-400 leading-relaxed">
                 Premium clothing for the modern individual. Quality craftsmanship, timeless design.
